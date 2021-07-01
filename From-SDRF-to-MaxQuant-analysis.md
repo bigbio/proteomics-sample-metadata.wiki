@@ -22,6 +22,7 @@ parse_sdrf convert-maxquant -s sdrf.tsv -f $PWD/yeast_UPS.fasta -r PATH_TO_RAW_F
 
 Here, we assume that the files _sdrf.tsv_ and _yeast_UPS.fasta_ are located in the current folder. Do not forget to add change _PATH_TO_RAW_FILES_ accordingly.
 ​
+
 __Important__: Always use absolute paths for the fasta file and the folder with the raw files, as MaxQuant can have issues with relative paths. You might need to change the `$PWD` function if you are in a Windows or a Mac environment.
 ​
 You will get a MaxQuant parameter file named `mqpar.xml`
