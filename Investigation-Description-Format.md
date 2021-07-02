@@ -1,4 +1,4 @@
-The MAGE-TAB is composed by two main files [SDRF](https://github.com/bigbio/proteomics-metadata-standard/wiki/Sample-and-Data-Relationship-Format-for-Proteomics) and IDF. The IDF (https://www.ebi.ac.uk/arrayexpress/help/creating_an_idf.html[investigation description format]) aims to capture the general description of the experiment and dataset. Similar to the exiting [ProteomeXchange.xml](additional-documentation/proteomeXchange-1.4.0.xsd) the IDF capture information about title of the experiment, a general description, or the submitter information.
+The MAGE-TAB is composed by two main files [SDRF](https://github.com/bigbio/proteomics-metadata-standard/wiki/Sample-and-Data-Relationship-Format-for-Proteomics) and IDF. The [IDF - investigation description format](https://www.ebi.ac.uk/arrayexpress/help/creating_an_idf.html) aims to capture the general description of the experiment and dataset. Similar to the exiting [ProteomeXchange.xml](additional-documentation/proteomeXchange-1.4.0.xsd) the IDF capture information about title of the experiment, a general description, or the submitter information.
 
 Example IDF: 
 
