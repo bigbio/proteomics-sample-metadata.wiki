@@ -56,7 +56,7 @@ The resulted maqpar.xml start with the following lines:
 	<lfqStabilizeLargeRatios>True</lfqStabilizeLargeRatios>
 ```
 ​
-The `mqpar.xml` for the UPS example can be found [here]().  
+The `mqpar.xml` for the UPS example can be found [here](https://github.com/bigbio/proteomics-metadata-standard/blob/master/additional-documentation/mqpar.xml).  
 
 __Note__: Check the description of the sdrf-pipelines for further option like setting the temporary folder or the number of threads to accelerate the MaxQuant analysis
 ​
