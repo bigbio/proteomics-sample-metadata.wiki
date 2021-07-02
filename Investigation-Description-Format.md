@@ -50,6 +50,6 @@ The [IDF specification](https://github.com/bigbio/proteomics-metadata-standard/t
 __NOTE__: By 2021, **for ProteomeXchange submitters**, the IDF is automatically generated from the submission.px. 
 
 
-#### Examples
+#### Examples
 
 PXD000612 - https://github.com/ypriverol/proteomics-metadata-standard/blob/master/annotated-projects/PXD000612/PXD000612.idf.tsv
