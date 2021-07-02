@@ -1,6 +1,6 @@
 As suggested in the guidelines, to convert from [SDRF to MaxQuant](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-MaxQuant-analysis) is to install the [sdrf-pipelines](https://github.com/bigbio/sdrf-pipelines) tool. 
 
-### Installing sdrf-pipelines
+#### Installing sdrf-pipelines
 
 Installing with pip: 
 
