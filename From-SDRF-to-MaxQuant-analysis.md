@@ -26,7 +26,37 @@ Here, we assume that the files _sdrf.tsv_ and _yeast_UPS.fasta_ are located in t
 __Important__: Always use absolute paths for the fasta file and the folder with the raw files, as MaxQuant can have issues with relative paths. You might need to change the `$PWD` function if you are in a Windows or a Mac environment.
 ​
 You will get a MaxQuant parameter file named `mqpar.xml`
+
+The resulted maqpar.xml start with the following lines: 
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<MaxQuantParams xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<fastaFiles>
+		<FastaFileInfo>
+			<fastaFilePath>/home/veit/Test_sdrf_MQ/yeast_UPS.fasta</fastaFilePath>
+			<identifierParseRule>&gt;([^\s]*)</identifierParseRule>
+			<descriptionParseRule>&gt;(.*)</descriptionParseRule>
+			<taxonomyParseRule></taxonomyParseRule>
+			<variationParseRule></variationParseRule>
+			<modificationParseRule></modificationParseRule>
+			<taxonomyId></taxonomyId>
+		</FastaFileInfo>
+	</fastaFiles>
+	<fastaFilesProteogenomics></fastaFilesProteogenomics>
+	<fastaFilesFirstSearch></fastaFilesFirstSearch>
+	<fixedSearchFolder></fixedSearchFolder>
+	<andromedaCacheSize>350000</andromedaCacheSize>
+	<advancedRatios>True</advancedRatios>
+	<pvalThres>0.005</pvalThres>
+	<neucodeRatioBasedQuantification>False</neucodeRatioBasedQuantification>
+	<neucodeStabilizeLargeRatios>False</neucodeStabilizeLargeRatios>
+	<rtShift>False</rtShift>
+	<separateLfq>False</separateLfq>
+	<lfqStabilizeLargeRatios>True</lfqStabilizeLargeRatios>
+```
 ​
+The `mqpar.xml` for the UPS example can be found [here]().  
 
 __Note__: Check the description of the sdrf-pipelines for further option like setting the temporary folder or the number of threads to accelerate the MaxQuant analysis
 ​
