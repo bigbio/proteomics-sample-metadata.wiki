@@ -1,0 +1,1 @@
+In order to search and find the proper ontology term to annotate a property of the sample of the RAW files in the SDRF, we recommend using the Ontology Lookup Service [OLS](https://www.ebi.ac.uk/ols/index).  
