@@ -1,6 +1,6 @@
 ## Example for re-analysing sdrf-annotated data with MaxQuant
 ​
-Here, we show how to re-analyse the proteomic standard data set ([publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706616/)) using the annotations in the [SDRF-file](http://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/sdrf.tsv). The procedure can easily adapt to other datasets.
+Here, we show how to re-analyse the proteomic standard data set ([publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706616/)) using the annotations in the [SDRF-file](https://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/sdrf.tsv). The procedure can easily adapt to other datasets.
 ​
 
 
@@ -10,7 +10,7 @@ We recommend using Conda for the installation.
 ​
 #### Data download
 
-You need to download the [SDRF file](http://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/sdrf.tsv), a database that contains the yeast proteome and the UPS proteins (e.g. [this one](https://github.com/wombat-p/MaxQuant-Workflow/raw/dev/data/yeast_UPS.fasta), and the [raw data files](ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/) from PRIDE.
+You need to download the [SDRF file](https://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/sdrf.tsv), a database that contains the yeast proteome and the UPS proteins (e.g. [this one](https://github.com/wombat-p/MaxQuant-Workflow/raw/dev/data/yeast_UPS.fasta), and the [raw data files](ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/12/PXD001819/) from PRIDE.
 ​
 #### Create MaxQuant parameter file
 ​
