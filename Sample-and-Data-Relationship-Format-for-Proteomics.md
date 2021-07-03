@@ -12,4 +12,6 @@ The SDRF-Proteomics is divided into three main blocks:
 
 The SDRF columns MUST starts with the __source name__ which is the sample accession. For best practices, we recommended to use Sample-1, Sample-2, ... . After the sample accession all the columns correspond to the sample characteristics, for example (__characteristics[organism]__), until the __assay name__ column which starts the Data file section.
 
-The Data properties section (__comment__) starts with the __assay name__ which is the Data file accession. After the  
+The Data properties section (__comment__) starts with the __assay name__ which is the Data file accession. After the __assay name__ the following properties (__comment__) are mandatory for SDRF-Proteomics: 
+
+- __comment[label]__: The label is the channel used in multiplex experiments (e.g, TMT126 - check the documentation for the [labelled methods](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#label-data))   
