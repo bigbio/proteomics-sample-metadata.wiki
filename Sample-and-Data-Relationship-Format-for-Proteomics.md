@@ -1,6 +1,6 @@
 Sample and Data Relationship Format for Proteomics
 
-The SDRF-Proteomics file format describes the sample characteristics and the relationships between samples and data files. The file format is a tab-delimited one where each ROW corresponds to a relationship between a Sample and a Data file, each column corresponds to an attribute/property of the Sample and the value in each cell is the specific value of the property for a given Sample.
+The [SDRF-Proteomics](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics) file format describes the sample characteristics and the relationships between samples and data files. The file format is a tab-delimited one where each ROW corresponds to a relationship between a Sample and a Data file, each column corresponds to an attribute/property of the Sample and the value in each cell is the specific value of the property for a given Sample.
 
 ![SDRF for proteomics](https://github.com/bigbio/proteomics-metadata-standard/raw/master/sdrf-proteomics/images/sdrf-nutshell.png)
 
@@ -10,4 +10,6 @@ The SDRF-Proteomics is divided into three main blocks:
 - __comment[...]__: These are the data properties. 
 - __factor value[...]__: These are the variables under study. 
 
-The SDRF columns MUST starts with the __source name__ which is the sample accession. For best practices, we recommended to use Sample-1, Sample-2, ... . After the sample accession all the columns correspond to the sample characteristics, for example (__characteristics[organism]__), until the __assay name__ column which starts the Data file section. 
+The SDRF columns MUST starts with the __source name__ which is the sample accession. For best practices, we recommended to use Sample-1, Sample-2, ... . After the sample accession all the columns correspond to the sample characteristics, for example (__characteristics[organism]__), until the __assay name__ column which starts the Data file section.
+
+The Data properties section (__comment__) starts with the __assay name__ which is the Data file accession. After the  
