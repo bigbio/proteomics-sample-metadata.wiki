@@ -15,7 +15,9 @@ The SDRF columns MUST starts with the __source name__ which is the sample access
 The [Data properties section](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#from-sample-data) (__comment__) starts with the __assay name__ which is the Data file accession. After the __assay name__ the following properties (__comment__) are mandatory for SDRF-Proteomics: 
 
 - __comment[label]__: The label is the channel used in multiplex experiments (e.g, TMT126 - check the documentation for the [labelled methods](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#label-data)). If the sample is not label free or the experiments haven't used any multiplex analytical method, the value MUST BE `label free sample`. 
-- __comment[fraction identifier]__: The fraction identifier is a __unique__ identifier for each Data file. Fraction identifiers helps to identified any type of Fractionation method including: High-performance liquid chromatography, Isoelectric focusing or Off-gel electrophoresis.      
+- __comment[fraction identifier]__: The fraction identifier is a __unique__ identifier for each Data file. Fraction identifiers help to identify any type of Fractionation method including: High-performance liquid chromatography, Isoelectric focusing or Off-gel electrophoresis.      
 
-The 
+The SDRF-Proteomics file format allows researchers and submitters to go from a simple file format like: 
+
+source name | assay name | fraction identifier | 
    
