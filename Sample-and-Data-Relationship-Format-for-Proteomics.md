@@ -19,8 +19,11 @@ The [Data properties section](https://github.com/bigbio/proteomics-metadata-stan
 
 The SDRF-Proteomics file format allows researchers and submitters to go from a simple file format like: 
 
-| source name | characteristics[organism] | characteristics[biological replicate] | assay name | comment[technical replicate] | comment[fraction identifier] | comment[label]    | factor value[organism] |
-|-------------|---------------------------|---------------------------------------|------------|------------------------------|------------------------------|-------------------|------------------------|
-| Sample-1    | homo sapiens              | 1                                     | ms_run 1   | 1                            | 1                            | label free sample | homo sapiens           |
-| Sample-2    | homo sapiens              | 1                                     | ms_run 2   | 1                            | 1                            | label free sample | homo sapiens           |
+| source name | characteristics[organism] | characteristics[organism part] | characteristics[biological replicate] | assay name | comment[technical replicate] | comment[fraction identifier] |   comment[label]  | factor value[organism part] |
+|:-----------:|:-------------------------:|--------------------------------|:-------------------------------------:|:----------:|:----------------------------:|:----------------------------:|:-----------------:|:---------------------------:|
+| Sample-1    | homo sapiens              | heart                          | 1                                     | ms_run 1   | 1                            | 1                            | label free sample | heart                       |
+| Sample-2    | homo sapiens              | liver                          | 1                                     | ms_run 2   | 1                            | 1                            | label free sample | liver                       |
    
+In the previous example, only contains the minimum information a researcher needs to understand where a Sample is located in a group of RAW files. The __factor value__ is used to define which characteristic from the sample is under study (e.g. organism part). In the example, two different label-free samples (one from the liver and one from the heart) with no fractionation are compared. 
+
+ 
