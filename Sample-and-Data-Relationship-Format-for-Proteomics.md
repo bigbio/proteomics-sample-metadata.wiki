@@ -19,5 +19,8 @@ The [Data properties section](https://github.com/bigbio/proteomics-metadata-stan
 
 The SDRF-Proteomics file format allows researchers and submitters to go from a simple file format like: 
 
-source name | assay name | fraction identifier | 
+| source name | characteristics[organism] | characteristics[biological replicate] | assay name | comment[technical replicate] | comment[fraction identifier] | comment[label]    | factor value[organism] |
+|-------------|---------------------------|---------------------------------------|------------|------------------------------|------------------------------|-------------------|------------------------|
+| Sample-1    | homo sapiens              | 1                                     | ms_run 1   | 1                            | 1                            | label free sample | homo sapiens           |
+| Sample-2    | homo sapiens              | 1                                     | ms_run 2   | 1                            | 1                            | label free sample | homo sapiens           |
    
