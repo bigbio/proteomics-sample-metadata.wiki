@@ -65,4 +65,8 @@ The ProteomeXchange consortium RECOMMEND providing [additional information to ea
 - comment[modification parameters]: [Post-translational modifications](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1021-protein-modifications) search in the experiment. 
 - comment[fragment mass tolerance]: [Fragment tolerances](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
 - comment[precursor mass tolerance]: [Precursor tolerance](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
+
+### 10 minutes Guide to annotate a PX dataset. 
+
+Short presentation about How to annotate a dataset. 
     
