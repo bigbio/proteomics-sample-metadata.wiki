@@ -1,5 +1,3 @@
-Sample and Data Relationship Format for Proteomics
-
 The [SDRF-Proteomics](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics) file format describes the sample characteristics and the relationships between samples and data files. The file format is a tab-delimited one where each ROW corresponds to a relationship between a Sample and a Data file, each column corresponds to an attribute/property of the Sample and the value in each cell is the specific value of the property for a given Sample.
 
 ![SDRF for proteomics](https://github.com/bigbio/proteomics-metadata-standard/raw/master/sdrf-proteomics/images/sdrf-nutshell.png)
@@ -24,6 +22,10 @@ The SDRF-Proteomics file format allows researchers and submitters to go from a s
 | Sample-1    | homo sapiens              | heart                          | 1                                     | ms_run 1   | 1                            | 1                            | label free sample | heart                       |
 | Sample-2    | homo sapiens              | liver                          | 1                                     | ms_run 2   | 1                            | 1                            | label free sample | liver                       |
    
-In the previous example, only contains the minimum information a researcher needs to understand where a Sample is located in a group of RAW files. The __factor value__ is used to define which characteristic from the sample is under study (e.g. organism part). In the example, two different label-free samples (one from the liver and one from the heart) with no fractionation are compared. 
+The previous example, only contains the minimum information a researcher needs to understand the Sample and Data file relationship. The __factor value__ is used to define which characteristic from the sample is under study (e.g. organism part). The example can be read as:  __Two different label-free samples (one from the liver and one from the heart in human) with no fractionation are compared__. 
+
+ 
+
+
 
  
