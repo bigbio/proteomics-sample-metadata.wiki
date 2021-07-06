@@ -4,6 +4,7 @@ Welcome to a 10 minutes tutorial of MAGE-TAB for proteomics.
   * [Investigation Description Format (IDF)](https://github.com/bigbio/proteomics-metadata-standard/wiki/Investigation-Description-Format)
   * [Sample and Data Relationship Format for Proteomics (SDRF-Proteomics)](https://github.com/bigbio/proteomics-metadata-standard/wiki/Sample-and-Data-Relationship-Format-for-Proteomics) 
   * [Finding ontology terms using OLS](https://github.com/bigbio/proteomics-metadata-standard/wiki/OLS:-finding-the-proper-ontology-terms)
+  * [Validating SDRF-Proteomics files](https://github.com/bigbio/proteomics-metadata-standard/wiki/Validating-an-SDRF)
 * Reanalysis of SDRF annotated datasets 
   * [SDRF to MaxQuant configuration file](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-MaxQuant-analysis)
   * [SDRF to OpenMS configuration file](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-OpenMS-configuration-file)
