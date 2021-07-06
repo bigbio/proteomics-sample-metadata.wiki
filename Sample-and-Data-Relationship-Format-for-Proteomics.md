@@ -55,4 +55,6 @@ Additionally, the ProteomeXchange request for every dataset to provide the follo
 
 - comment[cleavage agent details]: [Enzymes and cleavage](https://www.ebi.ac.uk/ols/ontologies/ms/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMS_1001044&viewMode=All&siblings=false) agents use in the experiment
 - comment[instrument]: [MS instrument](https://www.ebi.ac.uk/ols/ontologies/ms/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMS_1000463&viewMode=All&siblings=false) used to acquire the data. 
+
+Templates are designed to capture the minimum metadata at sample and data level, depending on the type of the experiment. For example for cell line datasets, the __characteristics[cell line]__ MUST be provided.   
     
