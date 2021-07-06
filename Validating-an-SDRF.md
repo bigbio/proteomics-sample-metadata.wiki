@@ -3,3 +3,33 @@ Before submitting to ProteomeXchange, researchers and submitters should validate
 ### sdrf-pipelines validator 
 
 The [sdrf-pipelines Python tool](https://github.com/bigbio/sdrf-pipelines) can be used to locally validate SDRF-Proteomics files.  
+
+#### Installing with pip: 
+
+```bash 
+pip install sdrf-pipelines
+``` 
+
+#### Installing with conda: 
+
+```bash 
+conda install sdrf-pipelines
+```
+
+and update with:
+
+```bash
+conda update sdrf-pipelines
+```
+
+or use the docker container:
+
+```bash
+docker pull quay.io/biocontainers/sdrf-pipelines:<tag>
+```
+
+#### Validating and SDRF-Proteomics file 
+
+`parse_sdrf validate-sdrf --sdrf_file {here_the_path_to_sdrf_file}`
+
+The validation will run two levels of validation: __schema validation__ and __semantic validation__. The __schema validation__ checks that the structure of the file is valid, the columns, the spaces, etc. The semantic validation checks that the values in the properties can be found in [OLS ontology service](https://github.com/bigbio/proteomics-metadata-standard/wiki/OLS:-finding-the-proper-ontology-terms). 
