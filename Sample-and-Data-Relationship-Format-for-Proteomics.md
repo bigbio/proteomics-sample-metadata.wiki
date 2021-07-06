@@ -8,14 +8,14 @@ The SDRF-Proteomics is divided into three main blocks:
 - __comment[...]__: These are the data properties. 
 - __factor value[...]__: These are the variables under study. 
 
-The SDRF columns MUST starts with the __source name__ which is the sample accession. For best practices, we recommended to use Sample-1, Sample-2, ... . After the sample accession all the columns correspond to the sample characteristics, for example (__characteristics[organism]__), until the __assay name__ column which starts the Data file section.
+The SDRF columns MUST starts with the __source name__ which is the sample accession. After the sample accession all the columns correspond to the sample characteristics, for example (__characteristics[organism]__), until the __assay name__ column which starts the Data file section.
 
 The [Data properties section](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#from-sample-data) (__comment__) starts with the __assay name__ which is the Data file accession. After the __assay name__ the following properties (__comment__) are mandatory for SDRF-Proteomics: 
 
 - __comment[label]__: The label is the channel used in multiplex experiments (e.g, TMT126 - check the documentation for the [labelled methods](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#label-data)). If the sample is not label free or the experiments haven't used any multiplex analytical method, the value MUST BE `label free sample`. 
 - __comment[fraction identifier]__: The fraction identifier is a __unique__ identifier for each Data file. Fraction identifiers help to identify any type of Fractionation method including: High-performance liquid chromatography, Isoelectric focusing or Off-gel electrophoresis.      
 
-The SDRF-Proteomics file format allows researchers and submitters to go from a simple file format like: 
+The values properties within the main three blocks __chracteristics__, __comment__ and __factor value__, MUST be ontology terms that can be found in the [OLS ontology service](https://github.com/bigbio/proteomics-metadata-standard/wiki/OLS:-finding-the-proper-ontology-terms). The SDRF-Proteomics file format allows researchers and submitters to go from a simple file format like: 
 
 | source name | characteristics[organism] | characteristics[organism part] | characteristics[biological replicate] | assay name | comment[technical replicate] | comment[fraction identifier] |   comment[label]  | factor value[organism part] |
 |:-----------:|:-------------------------:|--------------------------------|:-------------------------------------:|:----------:|:----------------------------:|:----------------------------:|:-----------------:|:---------------------------:|
@@ -26,7 +26,7 @@ The previous example, only contains the minimum information a researcher needs t
 
 With the following properties __source name__, __characteristics[biological replicate]__, __assay name__, __comment[technical replicate]__, __comment[label]__, __comment[fraction identifier]__, __factor value[sample property]__, the submitter can annotate the relation between the sample and the data file. However, more metadata is needed in order to understand the Sample source, the data acquisition protocol etc. 
 
-## SDRF-Proteomics templates. 
+## SDRF-Proteomics Sample templates. 
 
 ProteomeXchange partners has defined the [SDRF-Proteomics templates](https://github.com/bigbio/proteomics-metadata-standard/blob/master/templates/README.adoc); a group of guidelines and checklists of minimum sample metadata requested for different type of experiments. For example, for Human datasets the following metadata _MUST_ be provided: 
 
@@ -40,3 +40,5 @@ ProteomeXchange partners has defined the [SDRF-Proteomics templates](https://git
 - characteristics[cell type]: Cell type
 - characteristics[individual]: Unique identifier for the individual or patient
 - characteristics[biological replicate]: Biological replicate accession. These variable is related with the __factor value__.  
+
+Some sample terms values are   
