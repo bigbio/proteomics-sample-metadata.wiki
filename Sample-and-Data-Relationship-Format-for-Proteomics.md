@@ -41,4 +41,18 @@ ProteomeXchange partners has defined the [SDRF-Proteomics templates](https://git
 - characteristics[individual]: Unique identifier for the individual or patient
 - characteristics[biological replicate]: Biological replicate accession. These variable is related with the __factor value__.  
 
-Some sample terms values are   
+### Data files metadata
+
+As mentioned before, for each Data file the following metadata is required:
+
+- assay name: Identifier of the file 
+- comment[label]: The labelled used in the experiment. Some tools recognize it as channel.   
+- comment[fraction identifier]: Fraction identifier accession. If not fractionation is used, all the values can be `1`. 
+- comment[technical replicate]: Technical replicate accession. 
+- comment[data file]: Data file name, including the extension. 
+
+Additionally, the ProteomeXchange request for every dataset to provide the following properties: 
+
+- comment[cleavage agent details]: [Enzymes and cleavage](https://www.ebi.ac.uk/ols/ontologies/ms/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMS_1001044&viewMode=All&siblings=false) agents use in the experiment
+- comment[instrument]: [MS instrument](https://www.ebi.ac.uk/ols/ontologies/ms/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMS_1000463&viewMode=All&siblings=false) used to acquire the data. 
+    
