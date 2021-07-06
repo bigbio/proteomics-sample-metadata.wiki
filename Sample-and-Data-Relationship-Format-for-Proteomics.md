@@ -22,7 +22,7 @@ The SDRF-Proteomics file format allows researchers and submitters to go from a s
 | Sample-1    | homo sapiens              | heart                          | 1                                     | ms_run 1   | 1                            | 1                            | label free sample | heart                       |
 | Sample-2    | homo sapiens              | liver                          | 1                                     | ms_run 2   | 1                            | 1                            | label free sample | liver                       |
    
-The previous example, only contains the minimum information a researcher needs to understand the Sample and Data file relationship. The __factor value__ is used to define which characteristic from the sample is under study (e.g. organism part). The example can be read as:  __Two different label-free samples (one from the liver and one from the heart in human) with no fractionation are compared__. 
+The previous example, only contains the minimum information a researcher needs to understand the Sample and Data file relationship. The [__factor value__](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#11-sdrf-proteomics-study-variables) is used to define which characteristic from the sample is under study (e.g. organism part). The example can be read as:  __Two different label-free samples (one from the liver and one from the heart in human) with no fractionation are compared__. 
 
  
 
