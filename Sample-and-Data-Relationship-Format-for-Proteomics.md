@@ -24,8 +24,19 @@ The SDRF-Proteomics file format allows researchers and submitters to go from a s
    
 The previous example, only contains the minimum information a researcher needs to understand the Sample and Data file relationship. The [__factor value__](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#11-sdrf-proteomics-study-variables) is used to define which characteristic from the sample is under study (e.g. organism part). The example can be read as:  __Two different label-free samples (one from the liver and one from the heart in human) with no fractionation are compared__. 
 
- 
+With the following properties __source name__, __characteristics[biological replicate]__, __assay name__, __comment[technical replicate]__, __comment[label]__, __comment[fraction identifier]__, __factor value[sample property]__, the submitter can annotate the relation between the sample and the data file. However, more metadata is needed in order to understand the Sample source, the data acquisition protocol etc. 
 
+## SDRF-Proteomics templates. 
 
+ProteomeXchange partners has defined the [SDRF-Proteomics templates](https://github.com/bigbio/proteomics-metadata-standard/blob/master/templates/README.adoc); a group of guidelines and checklists of minimum sample metadata requested for different type of experiments. For example, for Human datasets the following metadata _MUST_ be provided: 
 
- 
+- source name: Sample identifier
+- characteristics[organism]: [Organism](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FOBI_0100026&viewMode=All&siblings=false) 
+- characteristics[ancestry category]: [Ancestry category](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FHANCESTRO_0004&viewMode=All&siblings=false)
+- characteristics[age]: Age of the individual, the [age should be formatted](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#121-how-to-encode-age) as the specification recommends 
+- characteristics[sex]: [Sex](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FPATO_0000047)
+- characteristics[disease]: [Disease under study](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fwww.ebi.ac.uk%2Fefo%2FEFO_0000408&viewMode=All&siblings=false)
+- characteristics[organism part]: [Organism part](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fwww.ebi.ac.uk%2Fefo%2FEFO_0000635&viewMode=All&siblings=false)
+- characteristics[cell type]: Cell type
+- characteristics[individual]: Unique identifier for the individual or patient
+- characteristics[biological replicate]: Biological replicate accession. These variable is related with the __factor value__.  
