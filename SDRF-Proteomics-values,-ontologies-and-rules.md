@@ -4,14 +4,14 @@ The value for each property (e.g. characteristics, comment) corresponding to eac
 
 - Free Text (Human readable): In the free text representation, the value is provided as text without Ontology support (e.g. colon or providing accession numbers). This is only RECOMMENDED when the text inserted in the table is the exact name of an ontology/CV term in EFO. If the term is not in EFO, other ontologies can be used.
 
-|===
-| source name | characteristics[organism]
 
-| sample 1 |homo sapiens
-| sample 2 |homo sapiens
-|===
+| source name | characteristics[organism] |
+|:-----------:|:-------------------------:|
+| sample 1    |       homo sapiens        |
+| sample 2    |       homo sapiens        |
 
-- Key=value representation (Human and Computer readable): The current representation aims to provide a mechanism to represent the complete information of the ontology/CV term including Accession, Name and other additional properties. In the key=value pair representation the Value of the property is represented as an Object with multiple properties, where the key is one of the properties of the object and the value is the corresponding value for the particular key. An example of of key value pairs are post-translational modifications <<ptms>>
+
+Key=value representation (Human and Computer readable): The current representation aims to provide a mechanism to represent the complete information of the ontology/CV term including Accession, Name and other additional properties. In the key=value pair representation the Value of the property is represented as an Object with multiple properties, where the key is one of the properties of the object and the value is the corresponding value for the particular key. An example of of key value pairs are post-translational modifications <<ptms>>
 
   NT=Glu->pyro-Glu; MT=fixed; PP=Anywhere; AC=Unimod:27; TA=E
 
@@ -53,9 +53,7 @@ There are general scenarios/use cases that are addressed by the following rules:
 
 Samples from healthy patients or individuals normally appear in manuscripts and annotations as healthy or normal. We RECOMMEND using the word “normal” mapped to term PATO_0000461 that is in EFO: normal PATO term. Example:
 
-|===
-| source name   | characteristics[organism] | characteristics[organism part] | characteristics[phenotype] | characteristics[compound] | factor value[phenotype]
-
-|sample_treat   | homo sapiens              | Whole Organism                 | necrotic tissue            | drug A                    | necrotic tissue
-|sample_control | homo sapiens              | Whole Organism                 | normal                     | none                      | normal
-|===
+| source name   | characteristics[organism] | characteristics[organism part] | characteristics[phenotype] | characteristics[compound] | factor value[phenotype] |
+|:-------------:|:-------------------------:|:------------------------------:|:--------------------------:|:-------------------------:|:-----------------------:|
+|sample_treat   | homo sapiens              | Whole Organism                 | necrotic tissue            | drug A                    | necrotic tissue         |
+|sample_control | homo sapiens              | Whole Organism                 | normal                     | none                      | normal                  |
