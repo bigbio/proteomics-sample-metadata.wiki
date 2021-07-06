@@ -57,4 +57,12 @@ Additionally, the ProteomeXchange request for every dataset to provide the follo
 - comment[instrument]: [MS instrument](https://www.ebi.ac.uk/ols/ontologies/ms/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMS_1000463&viewMode=All&siblings=false) used to acquire the data. 
 
 Templates are designed to capture the minimum metadata at sample and data level, depending on the type of the experiment. For example for cell line datasets, the __characteristics[cell line]__ MUST be provided.   
+
+### Annotating MS-based metadata 
+
+The ProteomeXchange consortium RECOMMEND providing [additional information to each RAW file](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#102-additional-data-files-technical-properties). This additional information includes: 
+
+- comment[modification parameters]: [Post-translational modifications](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1021-protein-modifications) search in the experiment. 
+- comment[fragment mass tolerance]: [Fragment tolerances](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
+- comment[precursor mass tolerance]: [Precursor tolerance](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
     
