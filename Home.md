@@ -1,6 +1,6 @@
 Welcome to a 10 minutes tutorial of MAGE-TAB for proteomics. 
 
-* [MAGE-TAB in a nutshell - Introduction video]() 
+* [MAGE-TAB in a nutshell - Introduction video](https://www.youtube.com/watch?v=TMDu_yTzYQM) 
   * [Investigation Description Format (IDF)](https://github.com/bigbio/proteomics-metadata-standard/wiki/Investigation-Description-Format)
   * [Sample and Data Relationship Format for Proteomics (SDRF-Proteomics)](https://github.com/bigbio/proteomics-metadata-standard/wiki/Sample-and-Data-Relationship-Format-for-Proteomics) 
   * [SDRF Proteomics values, ontologies and rules](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-Proteomics-values,-ontologies-and-rules)
