@@ -66,6 +66,6 @@ The ProteomeXchange consortium RECOMMEND providing [additional information to ea
 - comment[fragment mass tolerance]: [Fragment tolerances](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
 - comment[precursor mass tolerance]: [Precursor tolerance](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics#1023-precursor-and-fragment-mass-tolerances)
 
-### 130 minutes introduction to the File format 
+### 30 minutes introduction to the File format 
 
 [![MAGE-TAB for proteomics Introduction](https://img.youtube.com/vi/TMDu_yTzYQM/0.jpg)](https://www.youtube.com/watch?v=TMDu_yTzYQM "MAGE-TAB for proteomics Introduction, OxO")
