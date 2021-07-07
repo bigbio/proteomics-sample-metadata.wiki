@@ -69,3 +69,4 @@ The ProteomeXchange consortium RECOMMEND providing [additional information to ea
 ### 130 minutes introduction to the File format 
 
 https://www.youtube.com/watch?v=TMDu_yTzYQM
+[![MAGE-TAB for proteomics Introduction](https://img.youtube.com/vi/TMDu_yTzYQM/0.jpg)](https://www.youtube.com/watch?v=TMDu_yTzYQM "MAGE-TAB for proteomics Introduction, OxO")
