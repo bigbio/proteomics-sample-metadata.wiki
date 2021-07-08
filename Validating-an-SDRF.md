@@ -1,4 +1,4 @@
-Before submitting to ProteomeXchange, researchers and submitters should validate their [SDRF-Proteomics file format](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics). While, the PX submission tool allows users to validate their SDRF-Proteomics files, we recommend users to validate locally their files. But, How this can be done? 
+Before submitting to ProteomeXchange, researchers and submitters should validate their [SDRF-Proteomics file format](https://github.com/bigbio/proteomics-metadata-standard/tree/master/sdrf-proteomics). While the PX submission tool allows users to validate their SDRF-Proteomics files, we recommend users to validate locally their files before submission. How can this be done? 
 
 ### sdrf-pipelines validator 
 
@@ -32,4 +32,4 @@ docker pull quay.io/biocontainers/sdrf-pipelines:<tag>
 
 `parse_sdrf validate-sdrf --sdrf_file {here_the_path_to_sdrf_file}`
 
-The validation will run two levels of validation: __schema validation__ and __semantic validation__. The __schema validation__ checks that the structure of the file is valid, the columns, the spaces, etc. The semantic validation checks that the values in the properties can be found in [OLS ontology service](https://github.com/bigbio/proteomics-metadata-standard/wiki/OLS:-finding-the-proper-ontology-terms) and they are valid for the corresponding property. For example, the values in __characteristics[organism]__ should be present in the OLS ontology service under the [following term in EFO ontology](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FOBI_0100026)
+The validation will run two levels of validation: __schema validation__ and __semantic validation__. The __schema validation__ checks that the structure of the file is valid: the columns, the spaces, etc... The semantic validation checks that the values in the properties can be found in [OLS ontology service](https://github.com/bigbio/proteomics-metadata-standard/wiki/OLS:-finding-the-proper-ontology-terms) and they are valid for the corresponding property. For example, the values in __characteristics[organism]__ should be present in the OLS ontology service under the [following term in EFO ontology](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FOBI_0100026)
