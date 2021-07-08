@@ -11,7 +11,7 @@ The value for each property (e.g. characteristics, comment) corresponding to eac
 | sample 2    |       homo sapiens        |
 
 
-Key=value representation (Human and Computer readable): The current representation aims to provide a mechanism to represent the complete information of the ontology/CV term including Accession, Name and other additional properties. In the key=value pair representation the Value of the property is represented as an Object with multiple properties, where the key is one of the properties of the object and the value is the corresponding value for the particular key. An example of of key value pairs are post-translational modifications <<ptms>>
+Key=value representation (Human and Computer readable): The current representation aims to provide a mechanism to represent the complete information of the ontology/CV term including Accession, Name and other additional properties. In the key=value pair representation the Value of the property is represented as an Object with multiple properties, where the key is one of the properties of the object and the value is the corresponding value for the particular key. An example of of key value pairs is post-translational modifications (ptms):
 
   NT=Glu->pyro-Glu; MT=fixed; PP=Anywhere; AC=Unimod:27; TA=E
 
@@ -46,7 +46,7 @@ There are general scenarios/use cases that are addressed by the following rules:
 - **Not Applicable values**: In some cases, the column is mandatory but for some samples the corresponding value is not applicable. In those cases, users SHOULD use ‘not applicable’.
 - **Case sensitivity**: By specification the SDRF is case insensitive, but we RECOMMEND using lowercase characters throughout all the text (Column names and values).
 - **Spaces**: By specification the SDRF is case sensitive to spaces (sourcename != source name).
-- **Column order**: The SDRF MUST start with the source name column (accession/name of the sample), then all the sample characteristics; followed by the assay name. Finally, after the assay name all the comments (properties of the data file generated)
+- **Column order**: The SDRF MUST start with the source name column (accession/name of the sample of origin), then all the sample characteristics; followed by the assay name corresponding to the MS run. Finally, after the assay name all the comments (properties of the data file generated).
 - **Extension**: The extension of the SDRF should be .tsv or .txt.
 
 ### Normal and healthy samples
