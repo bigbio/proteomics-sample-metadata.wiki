@@ -4,7 +4,7 @@ Here, we show how to re-analyse the proteomic standard data set ([publication](h
 ​
 
 
-We used the following versionf of sdrf-pipelines: [sdrf-pipelines](https://github.com/bigbio/sdrf-pipelines) (0.0.14) and [MaxQuant](https://www.maxquant.org/) (1.6.10.43)
+We used the following versionf of sdrf-pipelines: [sdrf-pipelines](https://github.com/bigbio/sdrf-pipelines) (0.0.14) and [MaxQuant] (https://www.maxquant.org/) (1.6.10.43)
 ​
 We recommend using Conda for the installation.
 ​
@@ -20,14 +20,14 @@ The following command adds the experimental design, file paths and available sea
 parse_sdrf convert-maxquant -s sdrf.tsv -f $PWD/yeast_UPS.fasta -r PATH_TO_RAW_FILES
 ```
 
-Here, we assume that the files _sdrf.tsv_ and _yeast_UPS.fasta_ are located in the current folder. Do not forget to add change _PATH_TO_RAW_FILES_ accordingly.
+Here, we assume that the files _sdrf.tsv_ and _yeast_UPS.fasta_ are located in the current folder. Do not forget to change _PATH_TO_RAW_FILES_ accordingly.
 ​
 
 __Important__: Always use absolute paths for the fasta file and the folder with the raw files, as MaxQuant can have issues with relative paths. You might need to change the `$PWD` function if you are in a Windows or a Mac environment.
 ​
 You will get a MaxQuant parameter file named `mqpar.xml`
 
-The resulted maqpar.xml start with the following lines: 
+The resulted maqpar.xml starts with the following lines: 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
