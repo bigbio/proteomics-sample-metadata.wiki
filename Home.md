@@ -10,4 +10,5 @@ Welcome to a 10 minutes tutorial of MAGE-TAB for proteomics.
 * Reanalysis of SDRF annotated datasets 
   * [SDRF to MaxQuant configuration file](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-MaxQuant-analysis)
   * [SDRF to OpenMS configuration file](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-OpenMS-configuration-file)
+  * [SDRF to MSstats configuration file](https://github.com/bigbio/proteomics-metadata-standard/wiki/SDRF-to-MSstats-configuration-file)
 
